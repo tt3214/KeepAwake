@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-label="Keep Awake">
+  <rect width="256" height="256" rx="56" fill="#B45309"/>
+  <path d="M74 106h92v38a46 46 0 0 1-92 0z" fill="#FFFFFF"/>
+  <path d="M166 116h10a22 22 0 0 1 0 44h-14" fill="none" stroke="#FFFFFF" stroke-width="14" stroke-linecap="round"/>
+  <path d="M60 204h136" stroke="#FFFFFF" stroke-width="14" stroke-linecap="round"/>
+  <g fill="none" stroke="#FDE68A" stroke-width="10" stroke-linecap="round">
+    <path d="M98 82c-8-10 8-18 0-30M122 82c-8-10 8-18 0-30M146 82c-8-10 8-18 0-30"/>
+  </g>
+</svg>
